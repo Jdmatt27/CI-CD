@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Saludar
         run: echo 'Hola desde GitHub Actions'
-      - name: Fallo controlado
-        run: exit 1
+      - name: Nombre del runner
+        run: echo "Runner: $RUNNER_NAME"
       - name: Mostrar fecha
         run: date
